@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "couples:hug_token",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "couples_hug",
+      "minecraft:display_name": {
+        "value": "Hug Token"
+      },
+      "minecraft:max_stack_size": 16,
+      "minecraft:use_modifiers": {
+        "use_duration": 1.0
+      },
+      "minecraft:use_animation": "bow"
+    }
+  }
+}

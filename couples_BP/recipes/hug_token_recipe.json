@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "couples:hug_token_recipe"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      { "item": "minecraft:apple" },
+      { "item": "minecraft:sweet_berries" }
+    ],
+    "result": {
+      "item": "couples:hug_token",
+      "count": 2
+    }
+  }
+}

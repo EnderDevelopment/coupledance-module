@@ -1,0 +1,18 @@
+{
+  "resource_pack_name": "couples_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "couples_ring": {
+      "textures": "textures/items/couples_ring"
+    },
+    "couples_hug": {
+      "textures": "textures/items/couples_hug"
+    },
+    "couples_dance": {
+      "textures": "textures/items/couples_dance"
+    },
+    "couples_hands": {
+      "textures": "textures/items/couples_hands"
+    }
+  }
+}

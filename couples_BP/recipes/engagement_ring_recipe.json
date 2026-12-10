@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "couples:engagement_ring_recipe"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      " G ",
+      "GDG",
+      " G "
+    ],
+    "key": {
+      "G": { "item": "minecraft:gold_ingot" },
+      "D": { "item": "minecraft:diamond" }
+    },
+    "result": {
+      "item": "couples:engagement_ring"
+    }
+  }
+}

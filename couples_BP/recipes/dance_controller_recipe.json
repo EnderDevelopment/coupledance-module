@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "couples:dance_controller_recipe"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      " N ",
+      "GSG",
+      " G "
+    ],
+    "key": {
+      "N": { "item": "minecraft:noteblock" },
+      "G": { "item": "minecraft:gold_ingot" },
+      "S": { "item": "minecraft:string" }
+    },
+    "result": {
+      "item": "couples:dance_controller"
+    }
+  }
+}

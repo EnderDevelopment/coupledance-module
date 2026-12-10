@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "couples:dance_controller",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "couples_dance",
+      "minecraft:display_name": {
+        "value": "Dance Controller"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:use_modifiers": {
+        "use_duration": 1.0
+      },
+      "minecraft:use_animation": "bow"
+    }
+  }
+}
